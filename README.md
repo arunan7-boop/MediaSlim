@@ -17,3 +17,5 @@ https://ai.studio/apps/8752183b-2997-4ae4-a780-7877c58b220d
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+   Then open http://localhost:3000 in your browser (if the `PORT` environment variable is set, use that port instead).
